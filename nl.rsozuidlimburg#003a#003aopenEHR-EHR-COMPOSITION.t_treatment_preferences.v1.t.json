@@ -11,7 +11,7 @@
     },
     "otherContributors" : [ ],
     "lifecycleState" : {
-      "codeString" : "release_candidate"
+      "codeString" : "published"
     },
     "ipAcknowledgements" : { },
     "references" : { },
@@ -22,10 +22,10 @@
       "original_namespace" : "nl.rsozuidlimburg",
       "original_publisher" : "RSO Zuid-Limburg",
       "custodian_namespace" : "nl.rsozuidlimburg",
-      "sem_ver" : "1.0.0-rc.1",
+      "sem_ver" : "1.0.0",
       "is_singleton" : "ehr-tag-formName",
       "build_uid" : "",
-      "MD5-CAM-1.0.1" : "0746361fbf6c75c3fccf361c161a593a",
+      "MD5-CAM-1.0.1" : "d21b5454a71e2f093ece6da2e16a8f98",
       "PARENT:MD5-CAM-1.0.1" : "0a8590e666d6bfe0c863a79f4b610652"
     },
     "details" : {
@@ -166,7 +166,7 @@
     "valueSets" : { }
   },
   "adlVersion" : "1.4",
-  "buildUid" : "7175af3c-a868-3cd0-931b-6f3db104d95b",
+  "buildUid" : "8bbf56f8-b93f-30f4-868e-bc13ed52013a",
   "rmName" : "openehr",
   "rmRelease" : "1.1.0",
   "generated" : true,
